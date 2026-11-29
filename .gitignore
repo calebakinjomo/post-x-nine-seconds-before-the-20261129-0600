@@ -1,0 +1,9 @@
+out/
+clip*.mp4
+clip-video.mp4
+audio.m4a
+frame-*.png
+last.png
+*.filter
+makefun-card-*.webm
+build-video.mjs
